@@ -13,7 +13,7 @@ from analytics_pages import render_analytics
 import streamlit as st
 
 
-DEFAULT_BASE_URL = os.environ.get("TAUTULLI_URL", "http://PlexServer:8181")
+DEFAULT_BASE_URL = os.environ.get("TAUTULLI_URL", "http://192.168.1.234:8181")
 DEFAULT_API_KEY = os.environ.get("TAUTULLI_API_KEY", "")
 DEFAULT_LIBRARY_ID = "1"
 DEFAULT_MEDIA_FOLDER = r"Z:\Plex Movies"
